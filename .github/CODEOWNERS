@@ -1,0 +1,4 @@
+# File sensibili: richiedono attenzione particolare in revisione
+/.github/ @giosci1994
+/scripts/VERIFY.ps1 @giosci1994
+/package-lock.json @giosci1994
