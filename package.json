@@ -65,5 +65,9 @@
   },
   "dependencies": {
     "electron-updater": "^6.8.11"
+  },
+  "overrides": {
+    "semver": "^7.8.6",
+    "tar": "^8.0.2"
   }
 }
